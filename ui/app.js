@@ -222,23 +222,29 @@ addEventListener('keydown', e => {
 addEventListener('keyup', e => { if (e.key === 'Shift' && !e.target.closest?.('input,textarea')) press([{ t: 'button', id: 'shift', down: false }]); });
 
 // ---------- draw ----------
+// Redraws only when its inputs changed, and writes to the page only what differs from the last frame:
+// an idle page then costs nothing (no style changes means no repaint).
+const put = (el, key, v, write) => { if (el['_' + key] !== v) { el['_' + key] = v; write(v); } };
+let drawn = {};
 function draw() {
   requestAnimationFrame(draw);
   if (!snap) return;
+  const err = performance.now() <= errUntil, drag = Object.values(knobEls).some(e => e._drag);
+  if (!drag && drawn.snap === snap && drawn.live === live && drawn.latched === latchedPad && drawn.err === err) return;
+  drawn = { snap, live, latched: latchedPad, err };
   const L = leds(snap.state, snap.panel, { ...live, playing: live.playing && snap.panel.playing, slots: snap.slots });
-  L.pads.forEach((c, i) => { const el = padEls[i]; if (el._c !== c) { el._c = c; el.style.background = c || ''; } el.classList.toggle('latched', latchedPad === i + 1); });
-  for (const [id, el] of Object.entries(btnEls)) { const c = L.buttons[id] || null; if (el._c !== c) { el._c = c; el.style.background = c || ''; el.classList.toggle('lit', !!c && lum(c) > 110); } }
-  { const now = live.playing && snap.panel.playing ? live.positions?.[snap.panel.track]?.pattern : null; for (const b of $('bars').querySelectorAll('button[data-bar]')) b.classList.toggle('now', +b.dataset.bar === now); } // the bar now playing on the selected track
-  const kv = knobs(snap.state, snap.panel, PATCHES);
+  L.pads.forEach((c, i) => { const el = padEls[i]; put(el, 'c', c, v => { el.style.background = v || ''; }); put(el, 'latched', latchedPad === i + 1, v => el.classList.toggle('latched', v)); });
+  for (const [id, el] of Object.entries(btnEls)) put(el, 'c', L.buttons[id] || null, c => { el.style.background = c || ''; el.classList.toggle('lit', !!c && lum(c) > 110); });
+  { const now = live.playing && snap.panel.playing ? live.positions?.[snap.panel.track]?.pattern : null; for (const b of $('bars').querySelectorAll('button[data-bar]')) put(b, 'now', +b.dataset.bar === now, v => b.classList.toggle('now', v)); } // the bar now playing on the selected track
+  const kv = knobs(snap.state, snap.panel, PATCHES), knob = (id, v) => { const el = knobEls[id]; if (el._drag) el._v = undefined; else put(el, 'v', v, x => { el.dataset.v = x; paintKnob(id, x); }); }; // after a drag, paint the stored value again
   for (let k = 1; k <= 8; k++) {
-    const el = knobEls[k]; if (!el._drag) { el.dataset.v = kv[k - 1]; paintKnob(k, kv[k - 1]); }
-    el.querySelector('.led').style.background = L.knobLeds[k - 1] || '';
-    el.querySelector('small').textContent = L.knobLeds[k - 1] ? Math.round(kv[k - 1] * 127) : '';
+    const el = knobEls[k], led = el.querySelector('.led'), num = el.querySelector('small'); knob(k, kv[k - 1]);
+    put(led, 'c', L.knobLeds[k - 1] || '', v => { led.style.background = v; });
+    put(num, 't', L.knobLeds[k - 1] ? String(Math.round(kv[k - 1] * 127)) : '', v => { num.textContent = v; });
   }
-  if (!knobEls.volume._drag) { knobEls.volume.dataset.v = snap.state.master.volume; paintKnob('volume', snap.state.master.volume); }
-  const f = (snap.state.master.filter + 1) / 2; if (!knobEls.filter._drag) { knobEls.filter.dataset.v = f; paintKnob('filter', f); }
-  knobEls.filter.querySelector('.led').style.background = Math.abs(snap.state.master.filter) < 0.02 ? '#555' : '#8fc8ff';
-  if (performance.now() > errUntil) $('title').textContent = L.title;
+  knob('volume', snap.state.master.volume); knob('filter', (snap.state.master.filter + 1) / 2);
+  const fl = knobEls.filter.querySelector('.led'); put(fl, 'c', Math.abs(snap.state.master.filter) < 0.02 ? '#555' : '#8fc8ff', v => { fl.style.background = v; });
+  if (err) $('title')._t = null; else put($('title'), 't', L.title, v => { $('title').textContent = v; }); // an error message was written elsewhere
 }
 const lum = c => 0.3 * parseInt(c.slice(1, 3), 16) + 0.6 * parseInt(c.slice(3, 5), 16) + 0.1 * parseInt(c.slice(5, 7), 16);
 requestAnimationFrame(draw);

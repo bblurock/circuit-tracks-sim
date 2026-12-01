@@ -27,7 +27,8 @@ class CircuitProcessor extends AudioWorkletProcessor {
     const eng = this.engine;
     if (this.auds.length) this.auds = this.auds.filter(a => { if (a.at <= eng.clock) { for (const n of a.notes) eng.noteOff(a.track, n); return false; } return true; });
     eng.process(L, R, L.length);
-    if ((this.frames += L.length) >= 512) { this.frames = 0; this.port.postMessage(eng.live()); }
+    // only when something changed: a stopped engine sends nothing, so an idle page does no work
+    if ((this.frames += L.length) >= 512) { this.frames = 0; const m = eng.live(), k = JSON.stringify(m); if (k !== this.sent) { this.sent = k; this.port.postMessage(m); } }
     return true;
   }
 }

@@ -1,0 +1,16 @@
+{
+  "name": "circuit-tracks-sim",
+  "version": "0.1.0",
+  "description": "Unofficial software simulator of the Novation Circuit Tracks groovebox, playable in the browser and controllable by AI agents over MCP.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "sim": "node daemon.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "mcp": "node mcp.mjs"
+  }
+}

@@ -1,0 +1,6 @@
+exports/
+projects/
+pack/
+pack.previous-*/
+pack.incoming-*/
+upload-*

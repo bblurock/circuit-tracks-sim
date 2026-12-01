@@ -1,0 +1,4469 @@
+{
+ "version": 1,
+ "name": "first-light",
+ "tempo": 88,
+ "swing": 57,
+ "scale": 0,
+ "root": 9,
+ "seed": 11,
+ "tracks": [
+  {
+   "patch": 1,
+   "sample": 0,
+   "octave": -1,
+   "macros": null,
+   "level": 62,
+   "pan": 0,
+   "mute": false,
+   "reverb": 6,
+   "delay": 0,
+   "patterns": [
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 32,
+         "v": 100,
+         "g": 30,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 32,
+         "v": 78,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 32,
+         "v": 90,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 44,
+         "v": 64,
+         "g": 6,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 34,
+         "v": 100,
+         "g": 30,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 34,
+         "v": 78,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 34,
+         "v": 90,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 46,
+         "v": 64,
+         "g": 6,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 31,
+         "v": 100,
+         "g": 30,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 31,
+         "v": 78,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 31,
+         "v": 90,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 43,
+         "v": 64,
+         "g": 6,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 36,
+         "v": 100,
+         "g": 30,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 36,
+         "v": 78,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 36,
+         "v": 90,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 48,
+         "v": 64,
+         "g": 6,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ],
+   "chain": [
+    7,
+    7
+   ]
+  },
+  {
+   "patch": 33,
+   "sample": 0,
+   "octave": 0,
+   "macros": null,
+   "level": 68,
+   "pan": -0.15,
+   "mute": false,
+   "reverb": 38,
+   "delay": 18,
+   "patterns": [
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 44,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 48,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 51,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 55,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 48,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        },
+        {
+         "n": 51,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        },
+        {
+         "n": 55,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 44,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 48,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 51,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 55,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 44,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 48,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 51,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 55,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 46,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 50,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 53,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 60,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 50,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        },
+        {
+         "n": 53,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        },
+        {
+         "n": 60,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 46,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 50,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 53,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 60,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 46,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 50,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 53,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 60,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 43,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 46,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 50,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 53,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 46,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        },
+        {
+         "n": 50,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        },
+        {
+         "n": 53,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 43,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 46,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 50,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 53,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 43,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 46,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 50,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 53,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 48,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 51,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 55,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        },
+        {
+         "n": 58,
+         "v": 84,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 51,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        },
+        {
+         "n": 55,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        },
+        {
+         "n": 58,
+         "v": 58,
+         "g": 6,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 48,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 51,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 55,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        },
+        {
+         "n": 58,
+         "v": 72,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 48,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 51,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 55,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        },
+        {
+         "n": 58,
+         "v": 78,
+         "g": 24,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ],
+   "chain": [
+    7,
+    7
+   ]
+  },
+  {
+   "patch": 36,
+   "sample": 0,
+   "octave": 0,
+   "macros": null,
+   "level": 54,
+   "pan": 0.1,
+   "mute": false,
+   "reverb": 70,
+   "delay": 0,
+   "patterns": [
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 51,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        },
+        {
+         "n": 56,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        },
+        {
+         "n": 60,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 53,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        },
+        {
+         "n": 58,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        },
+        {
+         "n": 62,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 50,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        },
+        {
+         "n": 55,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        },
+        {
+         "n": 58,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 51,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        },
+        {
+         "n": 55,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        },
+        {
+         "n": 60,
+         "v": 80,
+         "g": 96,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ],
+   "chain": [
+    0,
+    3
+   ]
+  },
+  {
+   "patch": 35,
+   "sample": 0,
+   "octave": 0,
+   "macros": null,
+   "level": 120,
+   "pan": 0.2,
+   "mute": false,
+   "reverb": 62,
+   "delay": 46,
+   "patterns": [
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 67,
+         "v": 92,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 63,
+         "v": 70,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 60,
+         "v": 78,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [
+        {
+         "n": 63,
+         "v": 88,
+         "g": 36,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 65,
+         "v": 60,
+         "g": 6,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 62,
+         "v": 84,
+         "g": 24,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 65,
+         "v": 76,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [
+        {
+         "n": 70,
+         "v": 92,
+         "g": 30,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 67,
+         "v": 66,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 65,
+         "v": 86,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 62,
+         "v": 70,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [
+        {
+         "n": 58,
+         "v": 74,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 67,
+         "v": 90,
+         "g": 30,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [
+        {
+         "n": 63,
+         "v": 88,
+         "g": 36,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 60,
+         "v": 72,
+         "g": 18,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [
+        {
+         "n": 67,
+         "v": 64,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [
+        {
+         "n": 70,
+         "v": 58,
+         "g": 12,
+         "m": 0
+        }
+       ],
+       "hits": 0,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ],
+   "chain": [
+    7,
+    7
+   ]
+  },
+  {
+   "patch": 0,
+   "sample": 32,
+   "octave": 0,
+   "macros": [
+    0,
+    0.5,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "level": 66,
+   "pan": 0,
+   "mute": false,
+   "reverb": 0,
+   "delay": 0,
+   "patterns": [
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ],
+   "chain": [
+    7,
+    7
+   ]
+  },
+  {
+   "patch": 0,
+   "sample": 40,
+   "octave": 0,
+   "macros": [
+    0,
+    0.5,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "level": 104,
+   "pan": 0,
+   "mute": false,
+   "reverb": 24,
+   "delay": 0,
+   "patterns": [
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ],
+   "chain": [
+    7,
+    7
+   ]
+  },
+  {
+   "patch": 0,
+   "sample": 36,
+   "octave": 0,
+   "macros": [
+    0,
+    0.5,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "level": 96,
+   "pan": 0.25,
+   "mute": false,
+   "reverb": 0,
+   "delay": 0,
+   "patterns": [
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 127,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ],
+   "chain": [
+    7,
+    7
+   ]
+  },
+  {
+   "patch": 0,
+   "sample": 43,
+   "octave": 0,
+   "macros": [
+    0,
+    0.5,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "level": 86,
+   "pan": -0.3,
+   "mute": false,
+   "reverb": 20,
+   "delay": 0,
+   "patterns": [
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 96,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      {
+       "notes": [],
+       "hits": 1,
+       "v": 48,
+       "sample": null,
+       "prob": 8,
+       "tie": false,
+       "auto": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "start": 0,
+     "end": 15,
+     "rate": 4,
+     "dir": 0,
+     "steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ],
+   "chain": [
+    0,
+    0
+   ]
+  }
+ ],
+ "fx": {
+  "reverb": 4,
+  "delay": 9,
+  "bypass": false
+ },
+ "sidechain": {
+  "synth1": {
+   "source": 0,
+   "preset": 1
+  },
+  "synth2": {
+   "source": 0,
+   "preset": 0
+  }
+ },
+ "scenes": [
+  [
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    0,
+    3
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    7,
+    7
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "scene": 0,
+ "sceneChain": [
+  0,
+  6
+ ],
+ "master": {
+  "filter": 0,
+  "volume": 0.8,
+  "compressor": true
+ },
+ "note": "Original demo: a short night-to-morning piece in A minor (Fmaj7 - G - Em7 - Am7), arranged with a chain of 7 scenes. Built-in sounds only."
+}

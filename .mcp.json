@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "circuit-sim": {
+      "command": "node",
+      "args": [
+        "mcp.mjs"
+      ]
+    }
+  }
+}

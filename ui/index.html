@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circuit Tracks simulator</title>
+<link rel="stylesheet" href="/ui/style.css">
+</head>
+<body>
+<div id="layout">
+<aside id="sidebar" aria-label="Projects">
+  <button id="newProject" type="button">＋ New project</button>
+  <h2>Library</h2><ul id="libList"></ul>
+  <h2>Saved</h2><ul id="savedList"></ul>
+  <form id="saveForm"><label for="saveName">Save as new</label><input id="saveName" placeholder="new name" autocomplete="off" maxlength="60"><button>Save</button><p id="saveMsg" role="status"></p></form>
+  <h2>Sound bank</h2>
+  <p id="bankName" class="bank">built-in sounds</p>
+  <label class="filebtn">Import pack…<input id="packFile" type="file" accept=".circuittrackspack,.zip" hidden></label>
+  <label class="filebtn">Import sample…<input id="sampleFile" type="file" accept="audio/*,.wav,.flac,.mp3,.aiff,.m4a" hidden></label>
+  <button id="packRemove" type="button" hidden>Use built-in sounds</button>
+  <p id="packMsg" role="status" class="hint"></p>
+  <p class="hint">Library projects are read-only. What you change is a working copy: it is kept between visits and marked (edited). Click the project again to restore the original, or save your version under a new name. Nothing is ever overwritten.</p>
+</aside>
+<main>
+  <section id="panel" aria-label="Circuit Tracks panel">
+    <header><h1><b>CIRCUIT</b> TRACKS</h1><span class="tag">simulator · unofficial</span></header>
+    <div id="knobs"></div>
+    <div id="grid"></div>
+  </section>
+  <div id="bars" role="group" aria-label="Bars (simulator addition)"></div>
+  <div id="status"><span id="title"></span><span id="audio">Click anywhere to enable audio</span></div>
+  <section id="tools">
+    <div class="row">
+      <span id="info"></span>
+      <label id="soundLabel" for="soundSel">Sound</label><select id="soundSel" aria-label="Sound of the selected track"></select>
+      <label id="samplerRootBox" hidden title="The note at which the sample plays at its own speed">root <input id="samplerRoot" size="4" autocomplete="off" aria-label="Root note of the sample instrument"></label>
+      <button id="exportFlac">Export loop (FLAC)</button>
+      <button id="exportWav">Export loop (WAV)</button>
+      <a id="download" hidden></a>
+    </div>
+    <pre id="report" hidden></pre>
+    <details><summary>How to use with a mouse</summary>
+      <ul>
+        <li>Click a pad or button to press it. <b>Shift</b>, <b>Clear</b> and <b>Duplicate</b> latch: click once to hold, again to release (or hold the keyboard Shift key).</li>
+        <li><b>Right-click a pad</b> to keep it held (a long press). A held step (red) takes the keys or sample you click next; a held sample pad is placed on the steps you click. Right-click again to release.</li>
+        <li>Drag a knob up or down, or use the mouse wheel. Double-click the Master Filter to centre it.</li>
+        <li><b>Space</b> = Play / Stop.</li>
+      </ul>
+    </details>
+    <details><summary>Project</summary><pre id="describe"></pre></details>
+  </section>
+</main>
+<aside id="guide" aria-label="Guide">
+  <div class="tabs" role="tablist"><button id="tabHelp" role="tab" class="on">說明</button><button id="tabLearn" role="tab">教學</button></div>
+  <section id="helpPane">
+    <h3 id="viewTitle"></h3>
+    <ul id="viewLines"></ul>
+    <h3>滑鼠指到的控制</h3>
+    <p id="hoverName" class="hoverName"></p>
+    <p id="hoverText">把滑鼠移到任何按鈕、pad 或旋鈕上，這裡會說明它現在的作用。</p>
+  </section>
+  <section id="learnPane" hidden>
+    <select id="lessonSel" aria-label="課程"></select>
+    <p id="stepNo" class="stepNo"></p>
+    <p id="stepText"></p>
+    <p id="stepState" role="status"></p>
+    <div class="stepBtns"><button id="prevStep" type="button">上一步</button><button id="nextStep" type="button">下一步</button></div>
+    <p class="hint">閃爍的外框標出這一步要按的地方。照著做，做到了會自動進到下一步；沒有自動判斷的步驟請按「下一步」。</p>
+  </section>
+  <p id="modNote" role="status" hidden></p>
+</aside>
+</div>
+<script type="module" src="/ui/app.js"></script>
+</body>
+</html>

@@ -2,54 +2,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { Engine } from './dsp/engine.js';
-import { cycleBeats } from './core/sequencer.js';
 import { TRACKS } from './core/model.js';
 import { Biquad } from './dsp/util.js';
 
-const SR = 44100;
-// Render `beats` beats. loop=true: play the cycle twice and keep the second pass, so reverb/delay tails
-// and held notes wrap around and the file loops seamlessly.
-export function renderPcm(state, { beats, loop = true, sr = SR, tail = 0, xfade = true } = {}) {
-  const s = structuredClone(state), eng = new Engine(sr); eng.setState(s);
-  const cyc = beats ?? cycleBeats(s), n = Math.round(cyc * 60 / s.tempo * sr);
-  eng.play(true);
-  if (loop) { const a = new Float32Array(n), b = new Float32Array(n); eng.process(a, b, n); eng.energy.fill(0); }
-  // Free-running LFOs, noise and probability mean pass 3 is not sample-identical to pass 2. Rendering a little
-  // of pass 3 and cross-fading it into the head of pass 2 makes the wrap point continuous regardless. The fade is
-  // only 8 ms: long enough to hide the join, short enough to leave the first hit's level alone.
-  // xfade: false keeps the second pass untouched (used to compare against)
-  const F = loop && xfade ? Math.min(n >> 2, Math.round(0.008 * sr)) : 0, extra = loop ? F : Math.round(tail * sr);
-  const L = new Float32Array(n + extra), R = new Float32Array(n + extra);
-  eng.process(L.subarray(0, n), R.subarray(0, n), n);
-  if (!loop && extra) eng.stop();
-  if (extra) eng.process(L.subarray(n), R.subarray(n), extra);
-  let seamMismatchDb = null;
-  if (loop && !F) return { L, R, sr, beats: cyc, energy: Array.from(eng.energy), seamMismatchDb: null, seamFadeMs: 0 };
-  if (loop) {
-    let d = 0, e = 0, xy = 0, yy = 0;
-    for (let i = 0; i < F; i++) { d += (L[n + i] - L[i]) ** 2 + (R[n + i] - R[i]) ** 2; e += L[i] ** 2 + R[i] ** 2; xy += L[n + i] * L[i] + R[n + i] * R[i]; yy += L[n + i] ** 2 + R[n + i] ** 2; }
-    // The two heads are different takes of the same downbeat (other oscillator phases, other random choices). A plain
-    // cross-fade of two partly uncorrelated signals dips in level and softens the first hit, so the weights are
-    // normalised by the measured correlation to keep the power constant through the fade.
-    const c = Math.max(-0.9, Math.min(1, xy / (Math.sqrt(e * yy) || 1)));
-    for (let i = 0; i < F; i++) {
-      const w = 0.5 - 0.5 * Math.cos(Math.PI * i / F), a = 1 - w, g = 1 / Math.sqrt(a * a + w * w + 2 * a * w * c);
-      L[i] = (L[n + i] * a + L[i] * w) * g; R[i] = (R[n + i] * a + R[i] * w) * g;
-    }
-    seamMismatchDb = e > 0 ? +(10 * Math.log10(d / e + 1e-12)).toFixed(1) : null;
-    return { L: L.slice(0, n), R: R.slice(0, n), sr, beats: cyc, energy: Array.from(eng.energy), seamMismatchDb, seamFadeMs: F / sr * 1000 };
-  }
-  return { L, R, sr, beats: cyc, energy: Array.from(eng.energy) };
-}
-export function wavBytes(L, R, sr, bits = 24) {
-  const n = L.length, bps = bits / 8, buf = Buffer.alloc(44 + n * 2 * bps), max = 2 ** (bits - 1) - 1;
-  buf.write('RIFF', 0); buf.writeUInt32LE(36 + n * 2 * bps, 4); buf.write('WAVEfmt ', 8); buf.writeUInt32LE(16, 16); buf.writeUInt16LE(1, 20); buf.writeUInt16LE(2, 22);
-  buf.writeUInt32LE(sr, 24); buf.writeUInt32LE(sr * 2 * bps, 28); buf.writeUInt16LE(2 * bps, 32); buf.writeUInt16LE(bits, 34); buf.write('data', 36); buf.writeUInt32LE(n * 2 * bps, 40);
-  let p = 44;
-  for (let i = 0; i < n; i++) for (const ch of [L, R]) { const v = Math.round(Math.max(-1, Math.min(1, ch[i])) * max); if (bits === 16) buf.writeInt16LE(v, p); else buf.writeIntLE(v, p, 3); p += bps; }
-  return buf;
-}
+export { renderPcm, wavData } from './dsp/offline.js';
+import { renderPcm, wavData } from './dsp/offline.js';
+export const wavBytes = (L, R, sr, bits = 24) => Buffer.from(wavData(L, R, sr, bits).buffer);
 const db = x => x > 0 ? +(20 * Math.log10(x)).toFixed(2) : -Infinity;
 // Radix-2 FFT magnitude spectrum of a Hann-windowed block.
 export function spectrum(x, start, N) {

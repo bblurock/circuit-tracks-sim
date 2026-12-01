@@ -20,6 +20,18 @@ Claude controls it through the MCP server `circuit-sim`. `.mcp.json` in this fol
 npm test
 ```
 
+## Web demo (no install)
+
+```bash
+npm run build:web
+```
+
+This writes a static site to `dist/`: the same page, with the command host running inside the browser instead of in the daemon (`ui/transport-web.js`). There is no server code, so any static host works. The working copy, the 64 project slots and saved projects stay in the visitor's browser (localStorage); nothing is sent anywhere.
+
+The demo leaves out what needs Node: the MCP server, FLAC export (WAV export works, rendered in the page), and pack and sample import. Preview it with `python3 -m http.server -d dist 8788`.
+
+To publish on Cloudflare Pages from GitHub: create a Pages project connected to this repository, with build command `npm run build:web` and output directory `dist`. Every push to `main` then deploys, and pull requests get preview URLs. Or deploy once from your machine: `npx wrangler pages deploy dist`.
+
 ## How it is built
 
 One engine, three entry points. The same code produces what you hear in the page and what is written to a file.
@@ -30,10 +42,11 @@ One engine, three entry points. The same code produces what you hear in the page
 | `core/sequencer.js` | State → timed events (6 ticks per step, swing, probability, rate, direction, chains, scenes) |
 | `core/panel.js` | Hardware front panel: button / pad / knob events → edits, and the LED picture per view |
 | `dsp/` | Synth voices, synthesized drum kit, delay, reverb, side chain, master filter, compressor |
-| `daemon.mjs` | Holds the state, serves the page, HTTP API on 127.0.0.1 |
+| `core/host.js` | Every command and the panel state, with storage passed in (files in the daemon, localStorage in the web demo) |
+| `daemon.mjs` | Runs the host on Node, serves the page, HTTP API on 127.0.0.1; adds the commands that need Node (render, packs, samples) |
 | `mcp.mjs` | MCP server (stdio), a thin client of the daemon |
-| `render.mjs` | Offline render to WAV / FLAC with measurements |
-| `ui/` | The web panel and its AudioWorklet |
+| `render.mjs` | Offline render to WAV / FLAC with measurements (the render itself is `dsp/offline.js`) |
+| `ui/` | The web panel and its AudioWorklet; `ui/transport.js` is how the page reaches the host |
 
 ## MCP tools
 

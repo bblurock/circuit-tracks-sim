@@ -83,3 +83,6 @@ details { margin-top: 10px; } summary { cursor: pointer; }
 #bars #barLoop, #bars #barFollow { color: #111; background: #fff; border-color: #888; margin-left: 6px; }
 #bars #barLoop.on { background: #e0a800; border-color: #e0a800; color: #111; }
 #bars button:disabled { opacity: .45; cursor: default; }
+
+/* an element with the hidden attribute stays hidden even where a rule above sets its display */
+[hidden] { display: none !important; }

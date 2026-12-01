@@ -8,6 +8,7 @@ import { PATCHES } from '/dsp/patches.js';
 import { SAMPLE_NAMES } from '/dsp/drums.js';
 import { useBank, parseWav } from '/dsp/bank.js';
 import { BUTTON_HELP, viewHelp, padHelp, knobHelp, modNote, LESSONS } from '/ui/help.js';
+import * as api from '/ui/transport.js';
 
 const $ = id => document.getElementById(id);
 let errUntil = 0, snap = null, live = { playing: false, positions: [] }, ctx = null, node = null, latchedPad = null;
@@ -32,7 +33,7 @@ async function press(events) {
   // where the selected track is playing, so edits and live recording land on the pattern, step and micro step shown
   const lp = live.playing ? live.positions?.[snap.panel.track] : null, pos = lp ? { pattern: lp.pattern, step: lp.step, tick: Math.floor((((live.beat || 0) * 4) % 1) * 6), beat: live.beat } : null;
   const body = { events: events.map(ev => ev.t === 'button' ? { ...ev, ts: performance.now(), ...(pos ? { pos } : {}) } : pos && (ev.t === 'pad' || ev.t === 'knob') ? { ...ev, pos } : ev) };
-  const r = await fetch('/api/press', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }), j = await r.json();
+  const j = await api.press(body);
   if (!j.ok) { $('title').textContent = 'Error: ' + j.error; errUntil = performance.now() + 4000; return; }
   toAudio(j.fx);
 }
@@ -41,7 +42,7 @@ let bank, bankLoaded; // bank: undefined = not known yet, null = built-in, objec
 async function loadBank(name) {
   bankLoaded = name; let b = null;
   if (name) {
-    const p = await (await fetch('/api/pack')).json(), samples = [], sampleSr = [];
+    const p = await api.packInfo(), samples = [], sampleSr = [];
     await Promise.all((p.sampleUrls || []).map(async (u, i) => { if (!u) return; try { const w = parseWav(await (await fetch(u)).arrayBuffer()); samples[i] = w.data; sampleSr[i] = w.sr; } catch { samples[i] = null; } }));
     b = { name: p.name, patches: p.patches, samples, sampleSr, sampleNames: p.sampleNames, sampleRoots: p.sampleRoots, userOnly: p.userOnly };
   }
@@ -51,12 +52,12 @@ async function loadBank(name) {
 }
 $('packFile').addEventListener('change', async e => {
   const f = e.target.files[0]; if (!f) return; $('packMsg').textContent = 'Importing…';
-  const j = await (await fetch('/api/import-pack', { method: 'POST', headers: { 'Content-Type': 'application/octet-stream' }, body: f })).json();
+  const j = await api.importPack(f);
   $('packMsg').textContent = j.ok ? j.result : 'Import failed: ' + j.error; e.target.value = '';
 });
 $('sampleFile').addEventListener('change', async e => {
   const f = e.target.files[0]; if (!f) return; $('packMsg').textContent = 'Importing…';
-  const j = await (await fetch('/api/import-sample?name=' + encodeURIComponent(f.name.replace(/\.[^.]+$/, '')), { method: 'POST', headers: { 'Content-Type': 'application/octet-stream' }, body: f })).json();
+  const j = await api.importSample(f);
   $('packMsg').textContent = j.ok ? j.result + ' Pick it in the sound list of a drum track.' : 'Import failed: ' + j.error; e.target.value = '';
 });
 $('packRemove').onclick = async () => { const j = await cmd('remove_pack'); $('packMsg').textContent = j.ok ? j.result : j.error; };
@@ -116,12 +117,12 @@ function onState(s) {
   const beats = cycleBeats(s.state);
   $('info').textContent = `${s.state.name} · ${s.state.tempo} BPM · loop ${beats} beats (${(beats * 60 / s.state.tempo).toFixed(1)} s)`;
 }
-const es = new EventSource('/api/events');
-es.onmessage = e => { const m = JSON.parse(e.data); if (m.type === 'state') onState(m); else if (m.type === 'fx') toAudio(m.fx); };
-es.onerror = () => { $('title').textContent = 'Lost connection to the simulator daemon. Run: npm run sim'; };
+api.subscribe(m => { if (m.type === 'state') onState(m); else if (m.type === 'fx') toAudio(m.fx); }, msg => { $('title').textContent = msg; });
+// the browser-only demo has no daemon: hide what needs Node and say where the full version is
+if (api.demo) { document.body.classList.add('demo'); for (const id of ['exportFlac']) $(id).hidden = true; for (const el of document.querySelectorAll('.filebtn')) el.hidden = true; $('demoNote').hidden = false; }
 
 // ---------- sidebar: library (read-only) and locally saved projects ----------
-async function cmd(name, args = {}) { const r = await fetch('/api/cmd', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, args }) }); return r.json(); }
+const cmd = api.cmd;
 let listKey = '';
 function drawProjects(s) {
   if (!s.projects) return; // an older daemon is still running
@@ -246,10 +247,8 @@ requestAnimationFrame(draw);
 async function exportLoop(format) {
   const btns = [$('exportFlac'), $('exportWav')]; btns.forEach(b => { b.disabled = true; });
   try {
-    const r = await fetch('/api/cmd', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: 'render', args: { format } }) }), j = await r.json();
-    if (!j.ok) throw new Error(j.error);
-    const name = j.result.file.split('/').pop(), a = $('download');
-    a.href = '/exports/' + encodeURIComponent(name); a.download = name; a.textContent = `Download ${name}`; a.hidden = false;
+    const j = await api.exportLoop(format); if (!j.ok) throw new Error(j.error);
+    const a = $('download'); a.href = j.href; a.download = j.name; a.textContent = `Download ${j.name}`; a.hidden = false;
     $('report').hidden = false; $('report').textContent = JSON.stringify(j.result, null, 1);
   } catch (e) { $('report').hidden = false; $('report').textContent = 'Export failed: ' + e.message; }
   btns.forEach(b => { b.disabled = false; });

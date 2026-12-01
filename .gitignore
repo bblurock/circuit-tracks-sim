@@ -4,3 +4,4 @@ pack/
 pack.previous-*/
 pack.incoming-*/
 upload-*
+dist/

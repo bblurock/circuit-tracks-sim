@@ -4,6 +4,8 @@ An unofficial software simulator of the Novation Circuit Tracks groovebox, built
 
 **Not affiliated with, endorsed by or connected to Novation or Focusrite.** "Circuit Tracks" is their product; this is an independent fan project. No Novation sounds, samples or firmware are included: every built-in sound is synthesized by this code.
 
+**Try it in your browser:** https://circuit-tracks-sim.bblu.workers.dev/ (nothing to install; projects stay in your browser).
+
 ![The simulator playing "first-light"](docs/first-light.jpg)
 
 ## Use it
@@ -170,7 +172,7 @@ The sidebar lists the read-only projects in `library/` and the ones you saved lo
 
 ## Guide in the page
 
-**＋ New project** at the top of the sidebar starts an empty project. The right-hand column explains the page in Traditional Chinese: the 說明 tab describes the current view and whatever control the mouse is over; the 教學 tab has eight lessons that mark what to press and move on by themselves once the project state shows the step was done (`ui/help.js`, tested in `tests/help.test.mjs`). A notice appears while Shift, Clear or Duplicate is latched. All eight lessons were clicked through in a real browser against a second daemon (`CIRCUIT_SIM_PORT`, `CIRCUIT_SIM_DATA`) with audio disconnected.
+**＋ New project** at the top of the sidebar starts an empty project. The right-hand column explains the page in English or Traditional Chinese (the button next to the tabs switches; a browser set to Chinese starts in Chinese): the Guide tab describes the current view and whatever control the mouse is over; the Lessons tab has eight lessons that mark what to press and move on by themselves once the project state shows the step was done (`ui/help.js`, tested in `tests/help.test.mjs`). A notice appears while Shift, Clear or Duplicate is latched. All eight lessons were clicked through in a real browser against a second daemon (`CIRCUIT_SIM_PORT`, `CIRCUIT_SIM_DATA`) with audio disconnected.
 
 ## Mouse notes
 

@@ -71,3 +71,21 @@ test('a step that asks for a change is not complete on entering the view, only o
   run(4, 1, ['patterns'], ['pad:9']);
   run(5, 0, ['mixer'], ['pad:2']);
 });
+
+test('the guide is complete in both languages: English has no Chinese left, and Chinese is still Chinese', async () => {
+  const H = await import('../ui/help.js');
+  const s = M.newProject(), p = newPanel(); M.setPattern(s, { track: 'drum1', drum: 'x---x---' });
+  const views = [['synth1'], ['drum1'], ['synth1', 'velocity'], ['synth1', 'gate'], ['drum1', 'gate'], ['synth1', 'gate', 'gate'], ['synth1', 'settings'], ['synth1', 'settings', 'settings'], ['patterns'], ['mixer'], ['mixer', 'down'], ['fx'], ['fx', 'fx'], ['scales'], ['synth1', 'preset'], ['drum1', 'preset'], ['projects'], ['tempo'], ['synth1', 'note', 'note'], ['drum1', 'note', 'note']];
+  const collect = () => {
+    const out = [...BUTTONS.flatMap(id => H.BUTTON_HELP[id]), ...H.LESSONS.flatMap(l => [l.title, ...l.steps.map(st => st.text)])];
+    for (const seq of views) { tap(s, p, 'synth1', ...seq); const sn = snap(s, p), [title, lines] = H.viewHelp(sn); out.push(title, ...lines); for (let n = 1; n <= 32; n++) out.push(H.padHelp(n, sn)); for (const k of [1, 2, 3, 4, 5, 6, 7, 8, 'volume', 'filter']) out.push(H.knobHelp(k, sn)); }
+    tap(s, p, 'shift'); out.push(H.modNote(snap(s, p))); tap(s, p, 'shift');
+    return out.filter(Boolean);
+  };
+  try {
+    H.setLang('en'); const en = collect(), han = en.filter(x => /\p{Script=Han}/u.test(x));
+    assert.deepEqual(han, [], 'English texts with Chinese characters');
+    H.setLang('zh'); const zh = collect();
+    assert.equal(zh.length, en.length); assert.ok(zh.filter(x => /\p{Script=Han}/u.test(x)).length > zh.length * 0.6, 'most Chinese texts are Chinese');
+  } finally { H.setLang('en'); }
+});

@@ -51,21 +51,21 @@
   </section>
 </main>
 <aside id="guide" aria-label="Guide">
-  <div class="tabs" role="tablist"><button id="tabHelp" role="tab" class="on">說明</button><button id="tabLearn" role="tab">教學</button></div>
+  <div class="tabs" role="tablist"><button id="tabHelp" role="tab" class="on">Guide</button><button id="tabLearn" role="tab">Lessons</button><button id="langBtn" type="button" class="lang">中文</button></div>
   <section id="helpPane">
     <h3 id="viewTitle"></h3>
     <ul id="viewLines"></ul>
-    <h3>滑鼠指到的控制</h3>
+    <h3 id="hoverHead">Under the pointer</h3>
     <p id="hoverName" class="hoverName"></p>
-    <p id="hoverText">把滑鼠移到任何按鈕、pad 或旋鈕上，這裡會說明它現在的作用。</p>
+    <p id="hoverText"></p>
   </section>
   <section id="learnPane" hidden>
-    <select id="lessonSel" aria-label="課程"></select>
+    <select id="lessonSel" aria-label="Lesson"></select>
     <p id="stepNo" class="stepNo"></p>
     <p id="stepText"></p>
     <p id="stepState" role="status"></p>
-    <div class="stepBtns"><button id="prevStep" type="button">上一步</button><button id="nextStep" type="button">下一步</button></div>
-    <p class="hint">閃爍的外框標出這一步要按的地方。照著做，做到了會自動進到下一步；沒有自動判斷的步驟請按「下一步」。</p>
+    <div class="stepBtns"><button id="prevStep" type="button">Back</button><button id="nextStep" type="button">Next</button></div>
+    <p id="learnHint" class="hint"></p>
   </section>
   <p id="modNote" role="status" hidden></p>
 </aside>

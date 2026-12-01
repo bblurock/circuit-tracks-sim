@@ -7,7 +7,12 @@ import { cycleBeats } from '/core/sequencer.js';
 import { PATCHES } from '/dsp/patches.js';
 import { SAMPLE_NAMES } from '/dsp/drums.js';
 import { useBank, parseWav } from '/dsp/bank.js';
-import { BUTTON_HELP, viewHelp, padHelp, knobHelp, modNote, LESSONS } from '/ui/help.js';
+import { BUTTON_HELP, viewHelp, padHelp, knobHelp, modNote, LESSONS, setLang, getLang } from '/ui/help.js';
+
+// ---------- language of the guide: English, or Traditional Chinese ----------
+// The saved choice wins; otherwise a browser set to Chinese starts in Chinese and every other browser in English.
+{ let l = null; try { l = localStorage.getItem('circuit-lang'); } catch { /* blocked storage */ } setLang(l || ((navigator.languages || [navigator.language]).some(x => /^zh/i.test(x || '')) ? 'zh' : 'en')); }
+const T = (zh, en) => getLang() === 'zh' ? zh : en;
 import * as api from '/ui/transport.js';
 
 const $ = id => document.getElementById(id);
@@ -68,9 +73,9 @@ const lockedBar = s => s.panel.viewLock && s.panel.viewPat && s.panel.viewPat.ev
 const focusBar = async args => { const j = await cmd('focus_bar', args); if (!j.ok) say(j.error, false); };
 {
   const box = $('bars'), lab = document.createElement('span'); lab.textContent = 'Bar'; lab.className = 'lab'; box.append(lab);
-  for (let i = 0; i < 8; i++) { const b = document.createElement('button'); b.type = 'button'; b.dataset.bar = i; b.textContent = i + 1; b.title = `只看、只編輯第 ${i + 1} 小節（所有軌一起）。播放不受影響。Alt+${i + 1}`; b.onclick = () => focusBar({ bar: i + 1 }); box.append(b); }
-  const lp = document.createElement('button'); lp.type = 'button'; lp.id = 'barLoop'; lp.textContent = 'Loop'; lp.title = '只循環播放選中的小節（試聽用，不會改專案，匯出也不受影響）。Alt+L'; lp.onclick = () => focusBar({ loop: snap?.panel.focusLoop == null }); box.append(lp);
-  const fo = document.createElement('button'); fo.type = 'button'; fo.id = 'barFollow'; fo.textContent = 'Follow'; fo.title = '解除鎖定：畫面恢復跟著播放走，並停止 Loop。Alt+0'; fo.onclick = () => focusBar({ bar: null }); box.append(fo);
+  for (let i = 0; i < 8; i++) { const b = document.createElement('button'); b.type = 'button'; b.dataset.bar = i; b.textContent = i + 1; b.dataset.tip = i + 1; b.onclick = () => focusBar({ bar: i + 1 }); box.append(b); }
+  const lp = document.createElement('button'); lp.type = 'button'; lp.id = 'barLoop'; lp.textContent = 'Loop';  lp.onclick = () => focusBar({ loop: snap?.panel.focusLoop == null }); box.append(lp);
+  const fo = document.createElement('button'); fo.type = 'button'; fo.id = 'barFollow'; fo.textContent = 'Follow';  fo.onclick = () => focusBar({ bar: null }); box.append(fo);
 }
 function drawBars(s) {
   const sel = lockedBar(s), loop = s.panel.focusLoop;
@@ -269,15 +274,32 @@ padEls.forEach((el, i) => hoverOn(el, { kind: 'pad', n: i + 1 }));
 for (const [id, el] of Object.entries(knobEls)) hoverOn(el, { kind: 'knob', id: isNaN(+id) ? id : +id });
 function drawHover() {
   if (!snap) return; const h = hover, key = JSON.stringify([h, snap.rev]); if (key === hoverKey) return; hoverKey = key;
-  if (!h) { $('hoverName').textContent = ''; $('hoverText').textContent = '把滑鼠移到任何按鈕、pad 或旋鈕上，這裡會說明它現在的作用。'; return; }
-  if (h.kind === 'btn') { const [a, b] = BUTTON_HELP[h.id] || ['', '']; $('hoverName').textContent = btnEls[h.id].querySelector('span:not(.sh)').textContent.replace(/\s+/g, ' ') + ' 按鈕'; $('hoverText').textContent = a + (b ? '\n' + b : ''); }
-  else if (h.kind === 'pad') { $('hoverName').textContent = `Pad ${h.n}（第 ${Math.ceil(h.n / 8)} 列第 ${(h.n - 1) % 8 + 1} 格）`; $('hoverText').textContent = padHelp(h.n, snap); }
-  else { $('hoverName').textContent = typeof h.id === 'number' ? `旋鈕 ${h.id}` : h.id === 'volume' ? 'Master Volume' : 'Master Filter'; $('hoverText').textContent = knobHelp(h.id, snap); }
+  if (!h) { $('hoverName').textContent = ''; $('hoverText').textContent = T('把滑鼠移到任何按鈕、pad 或旋鈕上，這裡會說明它現在的作用。', 'Point at any button, pad or knob and this explains what it does right now.'); return; }
+  if (h.kind === 'btn') { const [a, b] = BUTTON_HELP[h.id] || ['', ''], label = btnEls[h.id].querySelector('span:not(.sh)').textContent.replace(/\s+/g, ' '); $('hoverName').textContent = T(label + ' 按鈕', label + ' button'); $('hoverText').textContent = a + (b ? '\n' + b : ''); }
+  else if (h.kind === 'pad') { const r = Math.ceil(h.n / 8), c = (h.n - 1) % 8 + 1; $('hoverName').textContent = T(`Pad ${h.n}（第 ${r} 列第 ${c} 格）`, `Pad ${h.n} (row ${r}, pad ${c})`); $('hoverText').textContent = padHelp(h.n, snap); }
+  else { $('hoverName').textContent = typeof h.id === 'number' ? T(`旋鈕 ${h.id}`, `Knob ${h.id}`) : h.id === 'volume' ? 'Master Volume' : 'Master Filter'; $('hoverText').textContent = knobHelp(h.id, snap); }
 }
 $('hoverText').style.whiteSpace = 'pre-line';
 const lesson = { li: 0, si: 0, mark: null, timer: null };
 try { const j = JSON.parse(localStorage.getItem('circuit-guide') || '{}'); if (LESSONS[j.li]?.steps[j.si]) { lesson.li = j.li; lesson.si = j.si; } if (j.tab === 'learn') setTimeout(() => showTab('learn'), 0); } catch { /* no saved place */ }
-LESSONS.forEach((l, i) => { const o = document.createElement('option'); o.value = i; o.textContent = l.title; $('lessonSel').append(o); });
+// Static labels of the page in the current language; called again when the language changes.
+function drawLabels() {
+  document.documentElement.lang = T('zh-Hant', 'en');
+  $('tabHelp').textContent = T('說明', 'Guide'); $('tabLearn').textContent = T('教學', 'Lessons');
+  $('langBtn').textContent = T('EN', '中文'); $('langBtn').title = T('Switch the guide to English', '把說明與教學切換成中文'); $('langBtn').setAttribute('aria-label', $('langBtn').title);
+  $('hoverHead').textContent = T('滑鼠指到的控制', 'Under the pointer'); $('lessonSel').setAttribute('aria-label', T('課程', 'Lesson'));
+  $('prevStep').textContent = T('上一步', 'Back');
+  $('learnHint').textContent = T('閃爍的外框標出這一步要按的地方。照著做，做到了會自動進到下一步；沒有自動判斷的步驟請按「下一步」。', 'The blinking outline marks what to press. Do the step and the lesson moves on by itself; for steps it cannot check, press Next.');
+  for (const b of $('bars').querySelectorAll('button[data-bar]')) b.title = T(`只看、只編輯第 ${b.dataset.tip} 小節（所有軌一起）。播放不受影響。Alt+${b.dataset.tip}`, `Show and edit bar ${b.dataset.tip} on every track. Playback is not affected. Alt+${b.dataset.tip}`);
+  $('barLoop').title = T('只循環播放選中的小節（試聽用，不會改專案，匯出也不受影響）。Alt+L', 'Loop only the selected bar, for listening (the project and exports are not changed). Alt+L');
+  $('barFollow').title = T('解除鎖定：畫面恢復跟著播放走，並停止 Loop。Alt+0', 'Unlock: the display follows playback again and the bar loop stops. Alt+0');
+  const sel = $('lessonSel'); sel.textContent = ''; LESSONS.forEach((l, i) => { const o = document.createElement('option'); o.value = i; o.textContent = l.title; sel.append(o); }); sel.value = lesson.li;
+}
+drawLabels();
+$('langBtn').onclick = () => {
+  setLang(getLang() === 'zh' ? 'en' : 'zh'); try { localStorage.setItem('circuit-lang', getLang()); } catch { /* private window */ }
+  drawLabels(); guideKey = ''; hoverKey = ''; if (snap) drawGuide(snap); if (lesson.mark !== null) enterStep(false);
+};
 function remember(tab) { try { localStorage.setItem('circuit-guide', JSON.stringify({ li: lesson.li, si: lesson.si, tab: tab ?? ($('learnPane').hidden ? 'help' : 'learn') })); } catch { /* private window */ } }
 function showTab(t) { $('helpPane').hidden = t !== 'help'; $('learnPane').hidden = t !== 'learn'; $('tabHelp').classList.toggle('on', t === 'help'); $('tabLearn').classList.toggle('on', t === 'learn'); remember(t); enterStep(false); }
 $('tabHelp').onclick = () => showTab('help'); $('tabLearn').onclick = () => showTab('learn');
@@ -287,9 +309,9 @@ function enterStep(reset = true) {
   if ($('learnPane').hidden || !snap) return;
   const L = LESSONS[lesson.li], st = L.steps[lesson.si];
   if (reset || lesson.mark === null) lesson.mark = st.mark ? st.mark(snap) : {};
-  $('lessonSel').value = lesson.li; $('stepNo').textContent = `第 ${lesson.si + 1} 步，共 ${L.steps.length} 步`; $('stepText').textContent = st.text; $('stepState').textContent = '';
+  $('lessonSel').value = lesson.li; $('stepNo').textContent = T(`第 ${lesson.si + 1} 步，共 ${L.steps.length} 步`, `Step ${lesson.si + 1} of ${L.steps.length}`); $('stepText').textContent = st.text; $('stepState').textContent = '';
   targets(st.target).forEach(e => e?.classList.add('hl'));
-  $('prevStep').disabled = lesson.li === 0 && lesson.si === 0; $('nextStep').textContent = lesson.si === L.steps.length - 1 ? (lesson.li === LESSONS.length - 1 ? '完成' : '下一課') : '下一步';
+  $('prevStep').disabled = lesson.li === 0 && lesson.si === 0; $('nextStep').textContent = lesson.si === L.steps.length - 1 ? (lesson.li === LESSONS.length - 1 ? T('完成', 'Finish') : T('下一課', 'Next lesson')) : T('下一步', 'Next');
   remember(); checkStep();
 }
 function move(d) {
@@ -301,13 +323,13 @@ function checkStep() {
   if ($('learnPane').hidden || !snap) return; const st = LESSONS[lesson.li].steps[lesson.si];
   if (st.manual || !st.done || lesson.timer) return;
   let ok = false; try { ok = st.done(snap, lesson.mark || {}); } catch { ok = false; }
-  if (ok) { $('stepState').textContent = '✓ 做到了'; lesson.timer = setTimeout(() => { lesson.timer = null; move(1); }, 1100); }
+  if (ok) { $('stepState').textContent = T('✓ 做到了', '✓ Done'); lesson.timer = setTimeout(() => { lesson.timer = null; move(1); }, 1100); }
 }
 $('prevStep').onclick = () => move(-1); $('nextStep').onclick = () => move(1);
 $('lessonSel').onchange = e => { lesson.li = +e.target.value; lesson.si = 0; lesson.mark = null; enterStep(); };
 function drawGuide(s) {
   const p = s.panel, t = s.state.tracks[p.track], key = JSON.stringify([p.view, p.track, p.expand, p.mixerMode, p.fxMode, s.state.fx, s.state.tempo, s.state.swing, s.state.root, s.state.scale, t.patterns[t.chain[0]].rate]);
-  if (key !== guideKey) { guideKey = key; const [title, lines] = viewHelp(s); $('viewTitle').textContent = '現在的畫面：' + title; const ul = $('viewLines'); ul.textContent = ''; for (const l of lines) { const li = document.createElement('li'); li.textContent = l; ul.append(li); } }
+  if (key !== guideKey) { guideKey = key; const [title, lines] = viewHelp(s); $('viewTitle').textContent = T('現在的畫面：', 'This view: ') + title; const ul = $('viewLines'); ul.textContent = ''; for (const l of lines) { const li = document.createElement('li'); li.textContent = l; ul.append(li); } }
   const m = $('modNote'), note = modNote(s); m.hidden = !note; m.textContent = note;
   drawHover(); if (lesson.mark === null) enterStep(); else checkStep();
 }

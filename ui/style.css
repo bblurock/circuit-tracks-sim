@@ -6,6 +6,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.4 ui-mo
 #guide .tabs { display: flex; gap: 4px; margin-bottom: 10px; }
 #guide .tabs button { flex: 1; font: inherit; padding: 6px; border: 1px solid #c9c5b8; background: #f6f4ee; border-radius: 6px; cursor: pointer; }
 #guide .tabs button.on { background: #1c1c1c; color: #fff; border-color: #1c1c1c; }
+#guide .tabs button.lang { flex: 0 0 auto; padding: 6px 10px; }
 #guide h3 { font-size: 12px; letter-spacing: .06em; color: #666; margin: 14px 0 6px; font-weight: 600; }
 #guide #viewTitle { font-size: 15px; color: #111; letter-spacing: 0; margin-top: 4px; }
 #guide ul { margin: 0; padding-left: 18px; } #guide li { margin-bottom: 6px; }
